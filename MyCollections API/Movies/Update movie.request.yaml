@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/movies/0"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Interstellar",
+      "director": "Christopher Nolan",
+      "year": 2014
+    }
+order: 4000

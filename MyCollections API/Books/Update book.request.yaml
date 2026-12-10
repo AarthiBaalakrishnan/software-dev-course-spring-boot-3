@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/books/0"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Brave New World",
+      "author": "Aldous Huxley",
+      "year": 1932
+    }
+order: 4000

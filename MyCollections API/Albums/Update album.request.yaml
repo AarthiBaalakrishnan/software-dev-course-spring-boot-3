@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/albums/1"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Rumours",
+      "artist": "Fleetwood Mac",
+      "year": 1977,
+      "tracks": 11
+    }
+order: 4000

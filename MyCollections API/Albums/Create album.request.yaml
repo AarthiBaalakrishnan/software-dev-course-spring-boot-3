@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/albums"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "In Rainbows",
+      "artist": "Radiohead",
+      "year": 2007,
+      "tracks": 10
+    }
+order: 2000

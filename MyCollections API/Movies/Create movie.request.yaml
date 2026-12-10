@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/movies"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "The Matrix",
+      "director": "The Wachowskis",
+      "year": 1999
+    }
+order: 2000

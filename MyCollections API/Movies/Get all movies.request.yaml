@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{baseUrl}}/movies"
+method: GET
+order: 1000

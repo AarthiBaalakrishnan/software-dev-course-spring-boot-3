@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/books"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "1984",
+      "author": "George Orwell",
+      "year": 1949
+    }
+order: 2000

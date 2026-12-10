@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{baseUrl}}/movies/0"
+method: DELETE
+order: 5000
